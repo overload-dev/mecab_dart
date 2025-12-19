@@ -1,0 +1,36 @@
+name: mecab_dart
+description: MeCab 일본어 형태소 분석기 Flutter FFI 바인딩. ipadic-NEologd 사전 지원.
+version: 1.0.0
+homepage: https://github.com/your-repo/mecab_dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  ffi: ^2.1.0
+  path: ^1.8.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    platforms:
+      windows:
+        pluginClass: none
+        ffiPlugin: true
+      linux:
+        pluginClass: none
+        ffiPlugin: true
+      android:
+        ffiPlugin: true
+      ios:
+        ffiPlugin: true
+      macos:
+        pluginClass: none
+        ffiPlugin: true
